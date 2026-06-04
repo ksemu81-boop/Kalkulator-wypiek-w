@@ -1,0 +1,20 @@
+[debug] [2026-06-04T21:29:24.995Z] ----------------------------------------------------------------------
+[debug] [2026-06-04T21:29:24.997Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Krzysiek\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js projects:list
+[debug] [2026-06-04T21:29:24.997Z] CLI Version:   15.19.1
+[debug] [2026-06-04T21:29:24.997Z] Platform:      win32
+[debug] [2026-06-04T21:29:24.997Z] Node Version:  v22.16.0
+[debug] [2026-06-04T21:29:24.998Z] Time:          Thu Jun 04 2026 23:29:24 GMT+0200 (czas środkowoeuropejski letni)
+[debug] [2026-06-04T21:29:24.998Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-04T21:29:25.007Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-06-04T21:29:25.007Z] > authorizing via signed-in user (ksemu81@gmail.com)
+[debug] [2026-06-04T21:29:25.011Z] Checked if tokens are valid: true, expires at: 1780612070716
+[debug] [2026-06-04T21:29:25.011Z] Checked if tokens are valid: true, expires at: 1780612070716
+[debug] [2026-06-04T21:29:25.012Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-06-04T21:29:25.177Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects?pageSize=1000, {"headers":{},"method":"GET","signal":{"reason":""}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects?pageSize=1000 failed, reason: unable to verify the first certificate
+[debug] [2026-06-04T21:29:25.177Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects?pageSize=1000
+[debug] [2026-06-04T21:29:25.243Z] FirebaseError: Failed to make request to https://firebase.googleapis.com/v1beta1/projects?pageSize=1000
+    at RetryOperation._fn (C:\Users\Krzysiek\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\apiv2.js:282:31)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
